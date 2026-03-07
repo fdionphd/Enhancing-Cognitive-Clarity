@@ -3,7 +3,7 @@
 Thesis Research Draft
 
 **Date:** 2024-10-11
-**Author:** F. Dion, Ph.D.
+**Author:** Dion Fryson, Ph.D.
 **ORCID:** https://orcid.org/0009-0008-2558-4897
 **DOI:** 10.5281/zenodo.18398705
 **Subject:** Consciousness Studies
@@ -126,4 +126,4 @@ The integrated approach recognizes that cognitive clarity represents not merely 
 ---
 
 **Formal Citation:**
-F. Dion, Ph.D. (2024). *Enhancing Cognitive Clarity*. TUOS Press. [https://doi.org/10.5281/zenodo.18398705](https://doi.org/10.5281/zenodo.18398705)
+Dion Fryson, Ph.D. (2024). *Enhancing Cognitive Clarity*. TUOS Press. [https://doi.org/10.5281/zenodo.18398705](https://doi.org/10.5281/zenodo.18398705)
